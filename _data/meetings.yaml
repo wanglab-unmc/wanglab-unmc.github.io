@@ -319,8 +319,8 @@
   location: "DRC II 6001"
 
 - date: "2026-12-14"
-  presenter: "No presenatation today"
-  topic: "TBA"
+  presenter: "-"
+  topic: "No presenatation today"
   location: "DRC II 3002"
 
 - date: "2026-12-21"
@@ -330,5 +330,5 @@
 
 - date: "2026-12-28"
   presenter: "Holidays"
-  topic: "TBA"
-  location: "DRC II 6001"
+  topic: "-"
+  location: "-"
