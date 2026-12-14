@@ -313,12 +313,22 @@
   topic: "Deep representation learning for clustering longitudinal survival data from electronic health records"
   location: "DRC II 3001"
 
-- date: "2026-11-23"
+- date: "2026-12-07"
   presenter: "Esther Ugwueke"
+  topic: "Joint AI-driven event prediction and longitudinal modeling in newly diagnosed and relapsed multiple myeloma"
+  location: "DRC II 6001"
+
+- date: "2026-12-14"
+  presenter: "No presenatation today"
+  topic: "TBA"
+  location: "DRC II 3002"
+
+- date: "2026-12-21"
+  presenter: "Liang Zhao"
   topic: "TBA"
   location: "DRC II 6001"
 
-- date: "2026-12-07"
-  presenter: "Liang Zhao"
+- date: "2026-12-28"
+  presenter: "Holidays"
   topic: "TBA"
   location: "DRC II 6001"
