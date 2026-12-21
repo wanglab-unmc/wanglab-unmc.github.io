@@ -1,4 +1,4 @@
-<p>Lab meetings are held every Monday 9:00 AM to 11:00 AM (CST).</p>
+<p>Lab meetings are held every Monday 2:00 PM to 4:00 PM (CST).</p>
 
 {% assign meetings_sorted = site.data.meetings | sort: "date" | reverse %}
 {% assign meetings_by_year = meetings_sorted | group_by_exp: "e", "e.date | slice: 0, 4" %}
