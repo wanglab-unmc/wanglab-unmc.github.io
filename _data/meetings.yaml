@@ -330,5 +330,70 @@
 
 - date: "2026-12-28"
   presenter: "-"
-  topic: "-"
-  location: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-01-04"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-01-11"
+  presenter: "Ruobing Liu"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-01-18"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-01-25"
+  presenter: "Esther Ugwueke"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-02-01"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-02-08"
+  presenter: "Liang Zhao"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-02-15"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-02-22"
+  presenter: "Ruobing Liu"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-03-01"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-03-08"
+  presenter: "Esther Ugwueke"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-03-15"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
+
+- date: "2027-03-22"
+  presenter: "Liang Zhao"
+  topic: "TBA"
+  location: "DRC II 6001"
+
+- date: "2027-03-29"
+  presenter: "-"
+  topic: "No presentation today"
+  location: "DRC II 3002"
